@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# SHARED WITH ASSETBAKE: copied by tools/sync_shared.py from aiasset/ai_asset_maker/job.py - do not edit here.
+# Shared with the full ReQuad and AssetBake; copied here by ReQuad's tools/build_lite.py - do not edit here.
 """The background job, seen from the user's Blender session.
 
 One worker process per job (worker.py in a second Blender, `-b --factory-startup`). A reader thread only moves

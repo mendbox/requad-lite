@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# SHARED WITH ASSETBAKE: copied by tools/sync_shared.py from aiasset/ai_asset_maker/pipeline/quads.py - do not edit here.
+# Shared with the full ReQuad and AssetBake; copied here by ReQuad's tools/build_lite.py - do not edit here.
 """Step 3, Quad-dominant mode: quads where the model is thick enough, triangles on thin parts, one welded mesh.
 
 The method and its limits come from the research (Findings 10 and 11): hybrid.py builds the mesh, a result check

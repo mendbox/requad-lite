@@ -3,7 +3,7 @@
 it, write the result file. `run(job, emit)` is called by worker.py; `emit(event, **fields)` talks to the add-on.
 
 Everything that makes the mesh is the code shared with AssetBake (gather, preclean, quads, hybrid, imclean, tris,
-measure: see ../SHARED.json). This file is this product's own: it only strings those steps together and words the
+measure). This file is this product's own: it only strings those steps together and words the
 report. A quad mesh that does not pass the shared result check is NOT handed out. The user then gets a triangle
 mesh of the same face count (AssetBake's Game builder: Decimate with its repair passes) and the reason in plain
 words, or, with that option off, no object and the reason.

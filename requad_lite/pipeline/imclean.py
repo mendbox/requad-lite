@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# SHARED WITH ASSETBAKE: copied by tools/sync_shared.py from aiasset/ai_asset_maker/pipeline/imclean.py - do not edit here.
+# Shared with the full ReQuad and AssetBake; copied here by ReQuad's tools/build_lite.py - do not edit here.
 """Instant Meshes helpers for the Quad-dominant mode: run, diagnose, post-clean, target loop.
 
 Taken over from the research code (research/ai-remesh-2026-11/imclean.py, Findings 8 to 13) with the binding

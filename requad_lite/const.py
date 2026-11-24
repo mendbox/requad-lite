@@ -2,7 +2,7 @@
 """Names and limits in one place. The product name and id come from blender_manifest.toml; nothing else spells
 them out, so a rename is an edit of the manifest.
 
-job.py and vendor.py (shared with AssetBake, see SHARED.json) read HERE, ADDON_ID, ADDON_NAME, VERSION and TMP_ENV
+job.py and vendor.py (shared with the full ReQuad) read HERE, ADDON_ID, ADDON_NAME, VERSION and TMP_ENV
 from this module."""
 import os
 import re

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# SHARED WITH ASSETBAKE: copied by tools/sync_shared.py from aiasset/ai_asset_maker/pipeline/preclean.py - do not edit here.
+# Shared with the full ReQuad and AssetBake; copied here by ReQuad's tools/build_lite.py - do not edit here.
 """Step 2: preclean the working mesh (bounding-box diagonal 100).
 
 Order matters (Findings 6 and 9): AI meshes arrive cut into pieces with doubled vertices on every UV seam, so

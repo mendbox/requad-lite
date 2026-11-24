@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# SHARED WITH ASSETBAKE: copied by tools/sync_shared.py from aiasset/ai_asset_maker/worker.py - do not edit here.
+# Shared with the full ReQuad and AssetBake; copied here by ReQuad's tools/build_lite.py - do not edit here.
 """Background worker: `blender -b --factory-startup --python worker.py -- <job.json>`.
 
 Does the whole job in its own Blender process, so the user's session stays responsive and its scene is not

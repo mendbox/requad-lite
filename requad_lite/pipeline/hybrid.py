@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# SHARED WITH ASSETBAKE: copied by tools/sync_shared.py from aiasset/ai_asset_maker/pipeline/hybrid.py - do not edit here.
+# Shared with the full ReQuad and AssetBake; copied here by ReQuad's tools/build_lite.py - do not edit here.
 """Quad-dominant ("hybrid") low mesh: quads on the thick body, decimated source triangles on thin regions, welded
 into one mesh. Taken over from the research code (research/ai-remesh-2026-11/hybrid.py, Findings 10 and 11), kept
 close to the measured code on purpose. Runs in the worker only.

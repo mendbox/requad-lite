@@ -416,6 +416,15 @@ if paid_on:
           hasattr(bpy.types.Scene, "requad") and hasattr(bpy.types, "REQUAD_PT_panel"))
     addon.register()
     check("Lite switched on again", hasattr(bpy.types.Scene, "requad_lite") and hasattr(bpy.types, "REQUAD_LITE_PT_panel"))
+    paid.unregister()
+    check("paid switched off: Lite is untouched", not hasattr(bpy.types.Scene, "requad") and
+          not hasattr(bpy.types, "REQUAD_PT_panel") and hasattr(bpy.types.Scene, "requad_lite") and
+          hasattr(bpy.types, "REQUAD_LITE_PT_panel") and hasattr(bpy.types, "REQUAD_LITE_OT_remesh") and
+          ops._on_load_pre in bpy.app.handlers.load_pre and report().get("name") == (result.name if result else None))
+    paid.register()
+    check("paid switched on again, both sets of names there", hasattr(bpy.types.Scene, "requad") and
+          hasattr(bpy.types, "REQUAD_PT_panel") and hasattr(bpy.types, "REQUAD_LITE_PT_panel") and
+          pops._on_load_pre in bpy.app.handlers.load_pre and ops._on_load_pre in bpy.app.handlers.load_pre)
 else:
     print("NOTE paid ReQuad not enabled: coexistence checks skipped", flush=True)
 
