@@ -5,6 +5,7 @@ import re
 
 from bpy.types import Panel
 
+from . import feedback
 from . import const, ops
 
 ICONS = {"INFO": "INFO", "WARNING": "ERROR", "ERROR": "CANCEL"}
@@ -70,6 +71,7 @@ class QRLITE_PT_panel(Panel):
     bl_region_type = "UI"
     bl_category = const.TAB
 
+    @feedback.below
     def draw(self, context):
         p = ops.settings(context)
         layout = self.layout

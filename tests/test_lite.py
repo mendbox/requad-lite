@@ -231,7 +231,7 @@ def remesh(src, label, expect="quads"):
 
 # ---------------------------------------------------------------------------------------------- identity, settings
 empty_scene()
-check("extension id, version, name", const.ADDON_ID == LITE_ID and const.VERSION == "1.0.0" and
+check("extension id, version, name", const.ADDON_ID == LITE_ID and const.VERSION == "1.0.1" and
       const.STORE_NAME == "ReQuad Lite - Quad Remesher for AI Meshes (Free)" and const.ADDON_NAME == "ReQuad Lite",
       "%s %s %s" % (const.ADDON_ID, const.VERSION, const.STORE_NAME))
 man = open(os.path.join(os.path.dirname(const.__file__), "blender_manifest.toml"), encoding="utf-8").read()
