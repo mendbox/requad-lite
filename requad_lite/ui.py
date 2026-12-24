@@ -5,7 +5,7 @@ import re
 
 from bpy.types import Panel
 
-from . import feedback
+from . import feedback, upsell
 from . import const, ops
 
 ICONS = {"INFO": "INFO", "WARNING": "ERROR", "ERROR": "CANCEL"}
@@ -86,9 +86,10 @@ class QRLITE_PT_panel(Panel):
         col.label(text="Faces: {:,} (Lite)".format(const.LITE_FACES), icon="MESH_GRID")
         col.prop(p, "hide_source")
 
+        upsell.draw_locked(layout, "Control", "MOD_REMESH", ("Choose Face Count", "Symmetry",))
         box = layout.box()
         wrapped(box, context, const.LITE_LINE, "INFO", inset=100)
-        box.operator("wm.url_open", text="Get the full version", icon="URL").url = const.FULL_URL
+        upsell.draw_full(box)
 
         # progress and Cancel are shown in every mode: the job keeps running when the user tabs into Edit Mode
         if running:

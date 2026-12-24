@@ -1,9 +1,9 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 import bpy
 
-from . import ops, ui
+from . import ops, ui, upsell
 
-_classes = ops.classes + ui.classes
+_classes = ops.classes + upsell.classes + ui.classes
 
 
 def register():

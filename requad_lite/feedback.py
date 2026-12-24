@@ -20,11 +20,11 @@ def _addon_version():
 
 
 def url(tab):
-    q = {"tab": tab}
+    q = {}
     if tab == "issues":  # no personal data: only versions and the system name
         q.update(v=_addon_version(), blender=bpy.app.version_string,
                  os="%s %s" % ({"Darwin": "macOS"}.get(platform.system(), platform.system()), platform.machine()))
-    return BASE + SLUG + "?" + urllib.parse.urlencode(q)
+    return BASE + SLUG + ("?" + urllib.parse.urlencode(q) if q else "") + "#" + tab
 
 
 def draw(layout):

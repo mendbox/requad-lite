@@ -231,7 +231,7 @@ def remesh(src, label, expect="quads"):
 
 # ---------------------------------------------------------------------------------------------- identity, settings
 empty_scene()
-check("extension id, version, name", const.ADDON_ID == LITE_ID and const.VERSION == "1.0.1" and
+check("extension id, version, name", const.ADDON_ID == LITE_ID and const.VERSION == "1.0.2" and
       const.STORE_NAME == "ReQuad Lite - Quad Remesher for AI Meshes (Free)" and const.ADDON_NAME == "ReQuad Lite",
       "%s %s %s" % (const.ADDON_ID, const.VERSION, const.STORE_NAME))
 man = open(os.path.join(os.path.dirname(const.__file__), "blender_manifest.toml"), encoding="utf-8").read()
@@ -304,7 +304,8 @@ opers = [t for k, t in log if k == "operator"]
 url = [r for (k, r) in log if k == "ref" and getattr(r, "url", None)]
 check("panel: 'Faces: 5,000 (Lite)' and the line about the cap", "Faces: 5,000 (Lite)" in labels and
       "Lite makes 5,000-face results" in labels and "5,000 to 50,000" in labels, labels[:200])
-check("panel: Get the full version opens the Gumroad page", "wm.url_open" in opers and url and url[0].url == FULL_URL)
+check("panel: full-version button opens the offer popup, not a direct link",
+      "requad_lite.full_only" in opers and not any(r.url == FULL_URL for r in url))
 check("panel: Remesh to Quads button, only the hide-source switch", "requad_lite.remesh" in opers and props == ["hide_source"],
       str(props))
 
